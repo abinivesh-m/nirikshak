@@ -1,0 +1,21 @@
+"""NIRIKSHAK brand theme for Streamlit.
+
+Place this file at .streamlit/config.toml in the project root. Streamlit reads
+it automatically and applies the palette to every widget, so the console no
+longer looks like the default template.
+"""
+
+[theme]
+primaryColor = "#1F3864"
+backgroundColor = "#F7F9FC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1F2937"
+font = "sans serif"
+
+[server]
+headless = true
+port = 8501
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
